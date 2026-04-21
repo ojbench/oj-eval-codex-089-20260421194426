@@ -1,0 +1,5 @@
+# Ignore local tokens and cores
+.env
+.acmoj_token
+core.*
+*.core
